@@ -4,7 +4,7 @@
 - Anlage des Arbeitsverzeichnis,
 -- Terraform schließt beim Lesevorgang alle Dateien mit der Endung *.tf des Arbeitsverzeichnisses mit innenliegende Terraform.exe ein,
 1. Exe im Verzeichnis ablegen
-2. Systemumgebugsvariablen setzten
+2. Systemumgebungsvariablen setzten
 
 
 ### Beispiel-MiniExample "Main.tf"
