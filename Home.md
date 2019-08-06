@@ -6,7 +6,6 @@
 1. Exe im Verzeichnis ablegen
 2. Systemumgebugsvariablen setzten
 
-![Bild](C:\Users\Schedor\Documents\Terraform.png)
 
 ### Beispiel-MiniExample "Main.tf"
 > Provider
@@ -16,8 +15,7 @@
 > region = "us-west-1"`
 > }
 
-Output nach initialisierung
-
+### Output nach Initialisierung
 ![](C:\Users\Schedor\Documents\Terraform.PNG)
 
 
