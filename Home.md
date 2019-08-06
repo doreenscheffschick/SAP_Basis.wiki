@@ -8,7 +8,7 @@
 
 ![Bild](C:\Users\Schedor\Documents\Terraform.png)
 
-# Beispiel-MiniExample "Main.tf"
+### Beispiel-MiniExample "Main.tf"
 > Provider
 > provider "oci" {`
 > access_key = ""`
