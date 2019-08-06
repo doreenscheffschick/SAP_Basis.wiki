@@ -1,8 +1,8 @@
 # Welcome to the SAP_Basis Wiki!
 
 - Download Terraform, https://www.terraform.io/downloads.html
-- Anlage des Arbeitsverzeichnis
--- Terraform schließt beim Lesevorgang alle Dateien des Arbeitsverzeichnisses ein terraform.exe - Verzeichnis welche mit der Endung *.tf versehen sind. 
+- Anlage des Arbeitsverzeichnis,
+-- Terraform schließt beim Lesevorgang alle Dateien mit der Endung *.tf des Arbeitsverzeichnisses mit innenliegende Terraform.exe ein,
 1. Exe im Verzeichnis ablegen
 2. Systemumgebugsvariablen setzten
 
